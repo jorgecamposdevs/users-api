@@ -1,6 +1,6 @@
 package com.ms.user.controllers;
 
-import com.ms.user.dtos.UserRecordRequestDTO;
+import com.ms.user.dtos.records.requests.UserRecordRequestDTO;
 import com.ms.user.entities.UserEntity;
 import com.ms.user.services.UserService;
 import jakarta.validation.Valid;
